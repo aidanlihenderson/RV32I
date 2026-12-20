@@ -1,0 +1,39 @@
+# Build directories
+/build/
+/obj_dir/
+
+# Compiled artifacts
+*.o
+*.a
+*.d
+*.so
+*.dylib
+
+# Simulation waveforms
+*.vcd
+*.fst
+*.vpd
+
+# Simulation and coverage outputs
+*.log
+coverage.dat
+/coverage/
+
+# Neovim temporary files
+*.swp
+*.swo
+*.un~
+
+# macOS metadata
+.DS_Store
+._*
+
+# Local environment configuration
+.env
+.env.local
+/config/local.env
+
+# Python virtual environments
+/.venv/
+__pycache__/
+*.pyc
